@@ -2,7 +2,7 @@
 
 Find and compare new cars in India. Describe the car you need in plain words, see ranked matches, and compare petrol, diesel, CNG, hybrid and electric cars side by side.
 
-**Live demo:** PASTE-YOUR-RENDER-LINK-HERE
+**Live demo:** https://drivematch-z9bu.onrender.com
 
 The demo runs on a free server, so the first load can take about a minute.
 
@@ -79,7 +79,7 @@ Limits: many makers do not publish mileage, so some cars have no running cost un
 ## Run it on Windows
 
 ```
-git clone https://github.com/dhirajguptatech/drivematch.git
+git clone https://github.com/dhirajgupta-githhub/drivematch.git
 cd drivematch
 python -m venv venv
 venv\Scripts\activate
