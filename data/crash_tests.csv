@@ -1,0 +1,33 @@
+brand,model,stars,adult_points,child_points,tested
+Honda,New Amaze,5,28.33,40.81,2025
+Hyundai,Venue,5,31.15,44.46,2026
+Hyundai,Verna,5,28.22,44,2026
+Kia,Seltos,5,31.70,45,2026
+Kia,Syros,5,30.21,44.42,2025
+Mahindra,Thar Roxx,5,31.09,45,2024
+Mahindra,XEV 9S,5,31.15,45,2026
+Mahindra,XEV 9e,5,32,45,2025
+Mahindra,XUV 3XO,5,29.36,43,2024
+Mahindra,XUV 7XO,5,30.76,44.97,2026
+Maruti Suzuki,Baleno,4,26.52,34.81,2025
+Maruti Suzuki,Brezza,5,30.41,43,2026
+Maruti Suzuki,Dzire,5,29.46,41.57,2025
+Maruti Suzuki,Invicto,5,30.43,44.90,2025
+Maruti Suzuki,Victoris,5,31.66,43,2025
+Maruti Suzuki,e VITARA,5,31.49,43,2025
+Nissan,Tekton,5,30.49,45,2026
+Renault,Duster,5,30.49,45,2026
+Tata,Altroz,5,29.65,44.90,2025
+Tata,Curvv,5,29.50,43.66,2024
+Tata,Curvv.ev,5,30.81,44.83,2024
+Tata,Harrier,5,30.08,44.54,2023
+Tata,Harrier.ev,5,32,45,2025
+Tata,Nexon,5,29.41,43.83,2024
+Tata,Nexon.ev,5,29.86,44.95,2025
+Tata,Punch,5,30.58,45,2025
+Tata,Punch.ev,5,31.09,45,2026
+Tata,Safari,5,30.08,44.54,2023
+Tata,Sierra,5,31.14,44.73,2026
+Tata,Sierra.ev,5,30.62,45,2026
+Toyota,Innova Hycross,5,30.47,45,2025
+Škoda,Kylaq,5,30.88,45,2025
