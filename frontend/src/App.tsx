@@ -127,7 +127,7 @@ export default function App() {
   return (
     <>
       <header className="top">
-        <h1>DriveMatch</h1>
+        <h1>DriveMatch <small>by Dhiraj Kumar</small></h1>
         <nav><a href="#compare">Compare fuels</a><a href="#world">World EVs</a></nav>
         {options && <p>{options.cars.toLocaleString("en-IN")} new car variants from {options.brands} brands in India</p>}
       </header>
@@ -156,6 +156,11 @@ export default function App() {
         <World />
       </main>
       <footer>
+        <p className="maker">
+          Designed and built by <strong>Dhiraj Kumar</strong>{" "}
+          <a href="https://github.com/dhirajgupta-githhub">GitHub</a>{" "}
+          <a href="https://www.linkedin.com/in/dhirajkumar231">LinkedIn</a>
+        </p>
         <p>
           Indian car data from <a href="https://carunbox.com">CarUnbox</a>, licensed under{" "}
           <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, as of 30 November 2026.
